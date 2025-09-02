@@ -1,0 +1,1 @@
+{"target": "CarbonEmission", "features": ["Vehicle Monthly Distance Km", "Frequency of Traveling by Air", "Vehicle Type"], "metrics": {"mse": 308041.3121302533, "r2": 0.7037233395286537}}
